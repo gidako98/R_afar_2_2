@@ -1,0 +1,7 @@
+﻿block_index,class_id,label,confidence,likely_component,signal_likely_component,description,recommendation,human_readable,top1_class_id,top1_label,top1_probability,top2_class_id,top2_label,top2_probability,top3_class_id,top3_label,top3_probability,top4_class_id,top4_label,top4_probability,top5_class_id,top5_label,top5_probability
+0,error_1,Ошибка 1,0.06804625689983368,Attenuator,PhaseShifter,неисправность аттенюатора,Что проверить инженеру для error_1.,"Предполагаемая неисправность: Ошибка 1 (error_1).
+Наиболее вероятно неисправен узел: Attenuator.
+Уверенность модели: 6.8%.
+Описание: неисправность аттенюатора
+Рекомендация: Что проверить инженеру для error_1.
+Ближайшие варианты по мнению сети: Ошибка 1 (6.8%), Ошибка 15 (6.8%), Ошибка 10 (6.8%).",error_1,Ошибка 1,0.06804625689983368,error_15,Ошибка 15,0.06783456355333328,error_10,Ошибка 10,0.06761249899864197,error_6,Ошибка 6,0.06704290211200714,error_4,Ошибка 4,0.06703081727027893

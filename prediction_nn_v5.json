@@ -1,0 +1,108 @@
+{
+  "input_file": "пример.xlsx",
+  "parse_report": {
+    "rows": 6145,
+    "cols": 16,
+    "restored_date_cells": 8,
+    "restored_examples": [
+      {
+        "cell": "K4",
+        "header": "re(S1_Phase1)",
+        "original_excel_date": "2026-04-03 00:00:00",
+        "restored_value": 3.04,
+        "number_format": "d-mmm"
+      },
+      {
+        "cell": "K7",
+        "header": "re(S1_Phase1)",
+        "original_excel_date": "2013-01-01 00:00:00",
+        "restored_value": 1.13,
+        "number_format": "mmm-yy"
+      },
+      {
+        "cell": "L690",
+        "header": "im(S1_Phase1)",
+        "original_excel_date": "1944-01-01 00:00:00",
+        "restored_value": 1.44,
+        "number_format": "mmm-yy"
+      },
+      {
+        "cell": "L2049",
+        "header": "im(S1_Phase1)",
+        "original_excel_date": "2027-03-01 00:00:00",
+        "restored_value": 3.27,
+        "number_format": "mmm-yy"
+      },
+      {
+        "cell": "K4100",
+        "header": "re(S1_Phase1)",
+        "original_excel_date": "2026-04-03 00:00:00",
+        "restored_value": 3.04,
+        "number_format": "d-mmm"
+      },
+      {
+        "cell": "K4103",
+        "header": "re(S1_Phase1)",
+        "original_excel_date": "2013-01-01 00:00:00",
+        "restored_value": 1.13,
+        "number_format": "mmm-yy"
+      },
+      {
+        "cell": "L4786",
+        "header": "im(S1_Phase1)",
+        "original_excel_date": "1944-01-01 00:00:00",
+        "restored_value": 1.44,
+        "number_format": "mmm-yy"
+      },
+      {
+        "cell": "L6145",
+        "header": "im(S1_Phase1)",
+        "original_excel_date": "2027-03-01 00:00:00",
+        "restored_value": 3.27,
+        "number_format": "mmm-yy"
+      }
+    ],
+    "num_blocks_16cols": 1
+  },
+  "num_blocks": 1,
+  "diagnoses": [
+    {
+      "block_index": 0,
+      "class_id": "error_1",
+      "label": "Ошибка 1",
+      "confidence": 0.06804625689983368,
+      "description": "неисправность аттенюатора",
+      "recommendation": "Что проверить инженеру для error_1.",
+      "likely_component": "Attenuator",
+      "signal_likely_component": "PhaseShifter",
+      "top_candidates": [
+        {
+          "class_id": "error_1",
+          "label": "Ошибка 1",
+          "probability": 0.06804625689983368
+        },
+        {
+          "class_id": "error_15",
+          "label": "Ошибка 15",
+          "probability": 0.06783456355333328
+        },
+        {
+          "class_id": "error_10",
+          "label": "Ошибка 10",
+          "probability": 0.06761249899864197
+        },
+        {
+          "class_id": "error_6",
+          "label": "Ошибка 6",
+          "probability": 0.06704290211200714
+        },
+        {
+          "class_id": "error_4",
+          "label": "Ошибка 4",
+          "probability": 0.06703081727027893
+        }
+      ],
+      "human_readable": "Предполагаемая неисправность: Ошибка 1 (error_1).\nНаиболее вероятно неисправен узел: Attenuator.\nУверенность модели: 6.8%.\nОписание: неисправность аттенюатора\nРекомендация: Что проверить инженеру для error_1.\nБлижайшие варианты по мнению сети: Ошибка 1 (6.8%), Ошибка 15 (6.8%), Ошибка 10 (6.8%)."
+    }
+  ]
+}
